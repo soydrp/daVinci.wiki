@@ -7,4 +7,7 @@ Rules:
 * daVinci is based on MIT open source license
 * daVinci is programmed in C#
 
+Versions
+* Unity 5.3
+* Excel 97-2003 or higher (for ExceltodaVinci.xls)
 
