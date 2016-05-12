@@ -1,1 +1,0 @@
-![](https://github.com/soydrp/daVinci/blob/master/documentation/ChartCapture.PNG)
